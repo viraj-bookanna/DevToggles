@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Candidate A, spacing widened: each brace shifted 2 units outward from the
+     centre (arm gap 8 -> 12 on the 108 grid), green #5BAF6E on slate. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M48,30 C43,30 42,33.5 42,39 L42,48 C42,52 39,54 35,54 C39,54 42,56 42,60 L42,69 C42,74.5 43,78 48,78"
+        android:strokeColor="#FF5BAF6E"
+        android:strokeWidth="7"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M60,30 C65,30 66,33.5 66,39 L66,48 C66,52 69,54 73,54 C69,54 66,56 66,60 L66,69 C66,74.5 65,78 60,78"
+        android:strokeColor="#FF5BAF6E"
+        android:strokeWidth="7"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

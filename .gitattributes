@@ -1,0 +1,12 @@
+# Normalize line endings in the index; LF in the working tree everywhere,
+# except the one file type Windows batch actually needs CRLF.
+* text=auto
+gradlew text eol=lf
+*.bat text eol=crlf
+
+# Binaries
+*.jar binary
+*.jks binary
+*.png binary
+*.ttf binary
+*.zip binary

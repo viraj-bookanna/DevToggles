@@ -1,0 +1,26 @@
+# Gradle / build outputs
+.gradle/
+build/
+app/build/
+app/.cxx/
+
+# IDE noise
+.idea/
+*.iml
+.vscode/
+
+# Machine-local SDK path
+local.properties
+
+# Signing keys - never commit. README.md has the regeneration command.
+*.jks
+*.keystore
+
+# Built artifacts
+*.apk
+*.aab
+
+# OS noise
+.DS_Store
+Thumbs.db
+*.log
